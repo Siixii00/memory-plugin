@@ -1,0 +1,19 @@
+{
+  "name": "Memory3D - 三維記憶系統",
+  "version": "1.0.0",
+  "description": "基於認知科學的三維記憶系統，支援五感提取、時空標註、情緒標記與遺忘曲線",
+  "author": "Sxiphone Team",
+  "type": "extension",
+  "requires": {
+    "sillytavern": ">=1.10.0"
+  },
+  "options": {
+    "enabled": true,
+    "autoMemory": true,
+    "sleepCycle": {
+      "enabled": true,
+      "startTime": "02:00",
+      "endTime": "06:00"
+    }
+  }
+}
